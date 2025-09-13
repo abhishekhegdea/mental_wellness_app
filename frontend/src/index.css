@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pastel-green: #B8E0D2;
+  --pastel-lavender: #D6CDEA;
+  --pastel-blue: #BFD7ED;
+  --warm-beige: #F6E7CB;
+  --accent: #A3C9A8;
+}
+
+body {
+  background: var(--warm-beige);
+  color: #222;
+  font-family: 'Poppins', 'Open Sans', Arial, sans-serif;
+}
+
+/* Example utility classes for backgrounds */
+.bg-pastelGreen { background-color: var(--pastel-green); }
+.bg-pastelLavender { background-color: var(--pastel-lavender); }
+.bg-pastelBlue { background-color: var(--pastel-blue); }
+.bg-warmBeige { background-color: var(--warm-beige); }
+.bg-accent { background-color: var(--accent); }
+
+/* Example for accessible focus */
+:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.dynamic-bg {
+  background: linear-gradient(120deg, #B8E0D2, #F7C8E0, #FFF6B7, #BFD7ED, #FFD6C0);
+  background-size: 400% 400%;
+  animation: gradientMove 15s ease-in-out infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+} 
